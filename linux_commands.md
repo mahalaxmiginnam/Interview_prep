@@ -36,3 +36,8 @@ bit_manipulation/{basics,solutions}
 # I want to create basics folder for my notes for for quick reference and DSA problems  
 find . -type d -name basics -exec touch {}/README.md {}/mental_model.md {}/notes.md {}/complexity.md {}/patterns.md \;
 
+# imported python notebook from google colab now i need to move to it's own folders. will be using github codespaces from now on. 
+
+mv current/file/path target/file/path
+
+mv /workspaces/Interview_prep/DSA_Arrays_and_Hashing.ipynb /workspaces/Interview_prep/arrays_and_hashing/basics
